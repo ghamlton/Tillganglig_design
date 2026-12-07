@@ -4,11 +4,37 @@
 body{
     font-family: "Atkinson Hyperlegible", sans-serif;
     margin: 1em;
+    background-color: #F5F5F5;
 }
 
 header{
     background-color: #FECC02;
     padding: .5em;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#introduktion{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#utbildning{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#avslutning{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 h1{
@@ -18,11 +44,13 @@ h1{
 p{
     line-height: 1.8;
     font-size: 1.2em;
-    max-width: 75ch;
+    max-width: 40ch;
 }
 
-p.quote{
+blockquote{
+    max-width: 40ch;
     font-style: italic;
+    font-size: 1.1em;
 }
 
 ul li{
